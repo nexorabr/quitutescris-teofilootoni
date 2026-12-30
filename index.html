@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Quitutes do Cris | Teófilo Otoni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--cacau:#3a1d14;--cobre:#c4572a;--leite:#f8eedb;--creme:#ecd9a8;--choc:#6b3320}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;font:17px/1.55 'Nunito',sans-serif;color:var(--cacau);background:var(--leite)}
+img{display:block;max-width:100%;height:auto}h1,h2,h3{font-family:'Fredoka',sans-serif;font-weight:600;margin:0;line-height:1.08}
+.camadas{height:30px;background:linear-gradient(var(--creme) 0 10px,var(--choc) 10px 20px,var(--cobre) 20px 30px)}
+.w{padding:68px 22px;max-width:1100px;margin:0 auto}.eb{font:800 13px 'Nunito';letter-spacing:.14em;text-transform:uppercase;color:var(--cobre);margin:0 0 12px}
+.esc{background:var(--cacau);color:var(--leite)}.esc .eb{color:var(--creme)}
+nav{position:sticky;top:0;z-index:5;background:var(--cacau);color:var(--leite);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;font:600 21px 'Fredoka'}
+nav .bt{font:800 14px 'Nunito';padding:9px 16px}
+.bt{display:inline-block;background:var(--cobre);color:#fff;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:10px}
+.bt.cl{background:var(--creme);color:var(--cacau)}
+.hero{background:var(--cacau);color:var(--leite);display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph img{width:100%;aspect-ratio:3/2.4;object-fit:cover}.hero .tx{padding:34px 22px 56px}
+.hero h1{font-size:clamp(38px,10.5vw,68px);margin-bottom:16px}.hero h1 em{font-style:normal;color:var(--creme)}.hero p{margin:0 0 26px;font-size:18px;max-width:30em}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+h2{font-size:clamp(32px,7.4vw,48px);margin-bottom:12px}.sub{margin:0 0 34px;max-width:34em}
+.itens{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.item{background:#fff;border-radius:16px;overflow:hidden;border:2px solid var(--cacau)}.item .pic img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.item .tx{padding:22px 22px 26px;position:relative}.item .n{font:700 15px 'Fredoka';color:var(--cobre);letter-spacing:.1em}.item h3{font-size:27px;margin:4px 0 8px}.item p{margin:0 0 20px}
+.frase{text-align:center;font:600 clamp(28px,7.2vw,50px)/1.2 'Fredoka';padding:110px 26px;max-width:900px;margin:0 auto}
+.oc{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}.oc img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:16px;margin-bottom:16px}.oc h3{font-size:27px;margin-bottom:8px}.oc p{margin:0}
+.casa p{max-width:36em;margin:0 0 16px;font-size:18px}.casa ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}.casa li{border-top:2px solid var(--cobre);padding:16px 0;font:600 22px 'Fredoka'}.casa li small{display:block;font:400 16px 'Nunito';margin-top:4px;opacity:.85}
+.gal{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.gal img{width:100%;aspect-ratio:4/4.2;object-fit:cover;border-radius:16px}
+form{color:var(--cacau);background:#fff;border:2px solid var(--cacau);border-radius:16px;padding:26px}fieldset{border:0;padding:0;margin:0 0 18px}legend{font:600 25px 'Fredoka';margin-bottom:12px}
+label{display:block;border:2px solid #e5d3ae;border-radius:10px;padding:13px 16px;margin:0 0 10px;cursor:pointer;background:var(--leite)}label input{margin-right:10px;accent-color:var(--cobre)}
+label:has(input[type=checkbox]:checked){background:var(--cacau);color:var(--leite);border-color:var(--cacau)}label:has(:focus-visible){outline:3px solid var(--cobre);outline-offset:2px}
+form>label{border:0;padding:0;background:none;cursor:default;margin-bottom:6px;font-weight:800}
+input[type=text]{width:100%;font:inherit;padding:13px 14px;border:2px solid #e5d3ae;border-radius:10px;background:var(--leite);margin-bottom:16px}
+[data-msg]{background:var(--leite);border-left:5px solid var(--cobre);padding:14px 16px;margin:0 0 18px;border-radius:0 10px 10px 0}form .bt{display:block;text-align:center}
+details{color:var(--leite);border-bottom:1px solid rgba(248,238,219,.3);padding:18px 0}summary{font:600 22px 'Fredoka';cursor:pointer;color:var(--leite)}details p{margin:12px 0 0;max-width:38em}
+.hor{display:grid;gap:0;margin:0 0 24px;padding:0;list-style:none;max-width:520px}.hor li{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid var(--creme);padding:13px 0}
+footer{background:var(--cacau);color:var(--leite);text-align:center;padding:34px 22px 100px;font-size:15px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.3)}.fix.on{transform:none}
+@media(min-width:800px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:660px}.hero .ph{order:2}.hero .ph img{height:100%;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px}
+.itens{grid-template-columns:repeat(3,minmax(0,1fr))}.oc{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.fix{left:auto;right:24px;width:300px}.casa .l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.casa li{border-top:2px solid var(--cobre)}}
+</style></head><body>
+<nav><span>Quitutes do Cris</span><a data-btn data-botao-topo class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero"><div class="ph"><img src="img/hero.jpg" alt="Doces no pote de creme, empilhados" width="1080" height="720"></div>
+<div class="tx"><h1 data-abre="1">Doce no pote, prato feito e <em>bolo de festa</em></h1>
+<p data-abre="2">Confeitaria Quitutes do Cris, no bairro Solidariedade, em Teófilo Otoni. Escolha o que vai hoje e peça direto pelo WhatsApp.</p>
+<div class="bts" data-abre="3" data-cta-topo><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt cl" href="#vitrine">Ver o que tem</a></div></div></header>
+<div class="camadas"></div>
+<section class="w" id="vitrine"><p class="eb">Vitrine</p><h2>O que sai da cozinha</h2><p class="sub">Seis jeitos de matar a vontade. Toque em “Pedir este” e a mensagem já abre pronta no WhatsApp.</p>
+<div class="itens">
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-creme.jpg" alt="Doce no pote de creme" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Doce no pote de creme</h3><p>Camadas no copo, pronto para levar. Para a sobremesa do almoço ou para dar de presente.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20doce%20no%20pote%20de%20creme." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-choc.jpg" alt="Doce no pote de chocolate" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Doce no pote de chocolate</h3><p>Para quem quer o doce na mão, sem prato nem talher. Cabe na bolsa e na lancheira.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20doce%20no%20pote%20de%20chocolate." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-prato1.jpg" alt="Prato com frango e linguiça" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Prato com frango e linguiça</h3><p>Almoço servido no prato, com salada e legumes ao lado. Para o dia em que não dá para cozinhar.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20prato%20com%20frango%20e%20lingui%C3%A7a." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-prato2.jpg" alt="Prato com carne e legumes" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Prato com carne e legumes</h3><p>Outro jeito de almoçar sem fazer fila na cozinha de casa: carne, frango, batata e salada.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20prato%20com%20carne%20e%20legumes." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-bolo.jpg" alt="Bolo decorado" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Bolo decorado</h3><p>Para a data que merece mesa posta: aniversário, bodas, encontro de família.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20bolo%20decorado." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/v-potes.jpg" alt="Potes para a mesa da festa" width="900" height="1125" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Potes para a mesa da festa</h3><p>Potes empilhados, um por convidado. Fica fácil de servir e de levar embora.</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20potes%20para%20festa." target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></section>
+<section class="esc"><p class="frase" data-palavras>Tem hora que a vontade é de doce, tem hora que é de almoço pronto. E tem data que pede bolo na mesa.</p></section>
+<div class="camadas"></div>
+<section class="w"><p class="eb">Para quando</p><h2>Para cada ocasião</h2><p class="sub">Do almoço de dia de semana à festa de aniversário de casamento.</p>
+<div class="oc"><div data-entra="sobe"><img src="img/oc-bodas.jpg" alt="Topo de bolo Bodas de Madeira" width="900" height="720" loading="lazy"><h3>Bodas e aniversários</h3><p>Quando a data é importante, o bolo vem decorado para ela. Conte a ocasião no pedido.</p></div>
+<div data-entra="sobe"><img src="img/oc-almoco.jpg" alt="Prato de almoço com carne e salada" width="1000" height="726" loading="lazy"><h3>Almoço sem complicação</h3><p>Prato montado, com salada ao lado. Para a pausa do trabalho ou o domingo preguiçoso.</p></div></div></section>
+<section class="esc casa"><div class="w"><p class="eb">A confeitaria</p><h2>Feito no Solidariedade</h2>
+<p>A Quitutes do Cris fica na R. Flôr da Cachoeira, 92, em Teófilo Otoni. Quem mora por perto passa para buscar; quem está longe chama no WhatsApp e combina.</p>
+<p>Doce, prato e bolo saem da mesma cozinha. Chame, diga o que quer e pergunte o valor na hora.</p>
+<div class="l"><ul><li>Doces no pote<small>Creme e chocolate, em copo fechado.</small></li><li>Pratos<small>Com carne, frango, salada e legumes.</small></li><li>Bolos decorados<small>Para a data que você quiser marcar.</small></li></ul></div></div></section>
+<div class="camadas"></div>
+<section class="w"><p class="eb">Galeria</p><h2>De pertinho</h2><p class="sub">Alguns pedidos como saem da cozinha.</p>
+<div class="gal"><img src="img/g-choc.jpg" alt="Doce no pote de chocolate com cobertura" width="700" height="700" loading="lazy"><img src="img/g-prato.jpg" alt="Prato com carne, batata e salada" width="700" height="900" loading="lazy"><img src="img/g-potes.jpg" alt="Potes de doce com tampa" width="700" height="700" loading="lazy"></div></section>
+<section class="esc"><div class="w" id="pedido"><p class="eb">Pedido</p><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e a mensagem se escreve sozinha.</p>
+<form data-pedido="5533988955537" data-oi="Oi, Quitutes do Cris! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="doce no pote de creme" checked>doce no pote de creme</label><label><input type="checkbox" value="doce no pote de chocolate">doce no pote de chocolate</label><label><input type="checkbox" value="prato do dia">prato do dia</label><label><input type="checkbox" value="bolo decorado">bolo decorado</label><label><input type="checkbox" value="potes para festa">potes para festa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Quitutes do Cris! Vim pelo site e quero pedir doce no pote de creme. O que tem hoje e qual o valor?</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="w"><p class="eb">Dúvidas</p><h2 style="color:var(--cacau)">Antes de pedir</h2><div class="duv" style="background:var(--cacau);border-radius:16px;padding:8px 24px;margin-top:22px">
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no formulário acima e toque em enviar. A mensagem abre pronta no WhatsApp da confeitaria.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a confeitaria passa pelo WhatsApp, na hora.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Dá para encomendar bolo?</summary><p>Pergunte no WhatsApp, com a data e o tamanho que você precisa.</p></details>
+<details><summary>Qual o horário?</summary><p>De terça a sábado, das 8h às 20h. Domingo, das 9h às 14h. Segunda fechado.</p></details>
+<details><summary>Posso ir aí?</summary><p>Pode. Fica na R. Flôr da Cachoeira, 92, no Solidariedade, em Teófilo Otoni.</p></details></div></section>
+<div class="camadas"></div>
+<section class="w"><p class="eb">Horário e endereço</p><h2>Passe por aqui</h2><ul class="hor"><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça a sábado</span><b>8h às 20h</b></li><li><span>Domingo</span><b>9h às 14h</b></li></ul>
+<p>R. Flôr da Cachoeira, 92 · Solidariedade<br>Teófilo Otoni, MG · CEP 39803-208</p><a data-btn class="bt" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer>Quitutes do Cris · Teófilo Otoni, MG · (33) 98895-5537</footer>
+<a data-btn class="bt fix" id="fix" href="https://wa.me/5533988955537?text=Oi%2C%20Quitutes%20do%20Cris%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
